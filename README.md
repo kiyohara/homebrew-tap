@@ -1,17 +1,21 @@
-# Homebrew Tap for slapex
+# Homebrew Tap
 
-This tap provides the Homebrew Cask for [slapex](https://github.com/kiyohara/slapex).
+## slapex
 
-## Install
+Install the [slapex](https://github.com/kiyohara/slapex) cask and check its version.
 
 ```sh
 brew install --cask kiyohara/tap/slapex
+slapex --version
 ```
 
-## Verify
+## git-secure-enclave-sign
+
+Sign Git commits with a Secure Enclave key on an Apple Silicon Mac running macOS 14 or later. See the [project README](https://github.com/kiyohara/git-secure-enclave-sign#利用の流れ) for key setup and Git configuration.
 
 ```sh
-slapex --version
+brew install kiyohara/tap/git-secure-enclave-sign
+git-secure-enclave-sign --help
 ```
 
 ## Release Maintenance
